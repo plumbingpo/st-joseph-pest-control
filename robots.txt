@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saintjosephpestcontrol.com/sitemap.xml
